@@ -1,0 +1,24 @@
+                 precision    recall  f1-score   support
+
+           call       0.99      0.97      0.98       151
+        dislike       0.99      0.99      0.99       129
+           fist       1.00      1.00      1.00        94
+           four       0.99      0.99      0.99       164
+           like       0.98      0.99      0.99       144
+           mute       0.95      0.99      0.97       108
+             ok       0.99      0.99      0.99       159
+            one       0.98      0.95      0.97       126
+           palm       0.98      0.99      0.99       165
+          peace       1.00      0.99      0.99       144
+ peace_inverted       1.00      0.99      1.00       150
+           rock       0.99      1.00      0.99       146
+           stop       0.97      0.97      0.97       148
+  stop_inverted       0.99      1.00      0.99       157
+          three       0.99      0.97      0.98       146
+         three2       1.00      0.99      1.00       166
+         two_up       0.99      0.99      0.99       134
+two_up_inverted       0.99      0.99      0.99       137
+
+       accuracy                           0.99      2568
+      macro avg       0.99      0.99      0.99      2568
+   weighted avg       0.99      0.99      0.99      2568
